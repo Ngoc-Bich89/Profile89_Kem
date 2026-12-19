@@ -9,7 +9,7 @@ export default function Hero() {
           <h1>{profile.name}</h1>
           <p className="role">{profile.role}</p>
           <p className="lede">{profile.summary}</p>
-          <p className="lede">Based in Ho Chi Minh City.</p>
+          <p className="lede">Based in Ho Chi Minh City</p>
           <div className="btns">
             <a className="btn k" href="#contact">Get in touch</a>
             <a className="btn" href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
